@@ -1,22 +1,46 @@
-<h1 align="center"> 💫 About Me: </h1>
+<h1 align="center">Hi, I'm Ashmit Prajapati 👋</h1>
 
-<p align="center"> 
-<a href="https://readme-typing-svg.herokuapp.com"><img src="https://readme-typing-svg.herokuapp.com?color=%2336BCF7&center=true&vCenter=true&width=600&lines=Hi+there+👋,+I+am+Ashmit+Prajapati;+Welcome+to+My+Profile+!;Always+learning+new+things+!+!+!" alt="githubashmit" /></a>
+<p align="center">
+  Full-Stack Developer · Computer Science Graduate · Machine Learning Enthusiast
 </p>
 
-<h3 align="center">Student at Lovely Professional University. </h3>
-<h3 align="center"> ML Enthusiast. Algorithmist. A.I.</h3>
-<h3 align="center"> Reach me at ashmit.prajapati@lpu.in</h3>
+<p align="center">
+  <a href="https://githubashmit.github.io/Portfolio/">
+    <img src="https://img.shields.io/badge/Portfolio-17365D?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio">
+  </a>
+  <a href="https://www.linkedin.com/in/ashmitprajapati/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logoColor=white" alt="LinkedIn">
+  </a>
+  <a href="mailto:ashmitgithub@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
+  </a>
+</p>
 
-![Rustic Minimal Wedding Print Banner](https://user-images.githubusercontent.com/115689443/221091119-1d8f71a6-712c-4769-8e4d-c430c22632dd.png)
+## About Me
 
-## 🌐 Socials:
-[![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/https://discord.com/channels/1039403244440526858/1043152112084852747) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/ashmitvisuals) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/ashmit-prajapati-b26657256/) [![Quora](https://img.shields.io/badge/Quora-%23B92B27.svg?logo=Quora&logoColor=white)](https://quora.com/profile/https://www.quora.com/profile/Ashmit-Prajapati-2) [![Stack Overflow](https://img.shields.io/badge/-Stackoverflow-FE7A16?logo=stack-overflow&logoColor=white)](https://stackoverflow.com/users/20744040) [![Twitter](https://img.shields.io/badge/Twitter-%231DA1F2.svg?logo=Twitter&logoColor=white)](https://twitter.com/https://twitter.com/AshmitPrajapat7) 
+I’m a Computer Science and Engineering graduate from **Lovely Professional University**. I build full-stack web applications with React, Node.js, and MongoDB, and I use Python to explore machine learning and computer vision.
 
-# 💻 Tech Stack:
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Adobe Premiere Pro](https://img.shields.io/badge/Adobe%20Premiere%20Pro-9999FF.svg?style=for-the-badge&logo=Adobe%20Premiere%20Pro&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobephotoshop-%2331A8FF.svg?style=for-the-badge&logo=adobephotoshop&logoColor=white) 	![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Framer](https://img.shields.io/badge/Framer-black?style=for-the-badge&logo=framer&logoColor=blue) ![Sketch](https://img.shields.io/badge/Sketch-FFB387?style=for-the-badge&logo=sketch&logoColor=black)
+I’ve also worked as a freelance prompt engineer at **Outlier**, where I wrote prompts, reviewed AI responses, and rewrote instructions to make them clearer.
 
+## Featured Projects
 
+| Project | What it does | Built with |
+| --- | --- | --- |
+| [**Gatherlane**](https://github.com/githubashmit/Gatherlane-social-media-project) | A social media platform where users can share posts, follow people, and chat in real time. | React, Node.js, Express, MongoDB Atlas, Socket.IO |
+| [**Student Coursework Management Web App**](https://github.com/githubashmit/Mern-arproject) | A web app that lets students create and manage coursework tasks and track their progress. | React, Tailwind CSS, Express, MongoDB, Zod |
+| [**OpenCV Webcam Face Detection**](https://github.com/githubashmit/opencv-webcam-face-detection) | A desktop demo that draws boxes around faces in a live webcam feed and tries to recognize people from saved sample photos. | Python, OpenCV, NumPy |
 
+## Tech Stack
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+| Area | Technologies |
+| --- | --- |
+| **Languages** | Python, Java, JavaScript, C++ |
+| **Frontend** | HTML, CSS, React, Vite, Tailwind CSS |
+| **Backend** | Node.js, Express, REST APIs, Socket.IO |
+| **Databases** | MongoDB, SQL, Supabase |
+| **Machine Learning & Computer Vision** | TensorFlow, Keras, NumPy, Pandas, OpenCV |
+| **Developer Tools** | Git, GitHub, VS Code, Jupyter Notebook, Postman, Figma |
+
+## Find Me Online
+
+[Portfolio](https://githubashmit.github.io/Portfolio/) · [LinkedIn](https://www.linkedin.com/in/ashmitprajapati/) · [Instagram](https://instagram.com/ashmitvisuals) · [Stack Overflow](https://stackoverflow.com/users/20744040)
